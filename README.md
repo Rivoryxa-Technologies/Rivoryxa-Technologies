@@ -4,6 +4,16 @@ RTL verification for semiconductor and RISC-V teams. We investigate design bugs,
 
 We agree the question, inputs, deliverables, and completion criteria before work starts. When a check cannot establish an answer, we record the remaining uncertainty and the next step.
 
+## Recent upstream fixes
+
+Fixes we found, reproduced and submitted to the projects themselves, reviewed by their maintainers.
+
+| Project | Pull request | Status |
+| --- | --- | --- |
+| Verilator | [Disjunction of three or more terms after a multi-cycle antecedent never failed (#9382)](https://github.com/verilator/verilator/pull/9382) | Merged |
+| CHIPS Alliance VeeR EL2 | [Capture the illegal instruction for mtval only when it is decoded (#651)](https://github.com/chipsalliance/Cores-VeeR-EL2/pull/651) | Merged |
+| CHIPS Alliance Caliptra subsystem | [Let FcAxiFilterDiscard_A wait for the write data (#1534)](https://github.com/chipsalliance/caliptra-ss/pull/1534) | Approved |
+
 ## How we work, in sixteen documents
 
 [CORE-V investigation reports](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports) shows the method applied to real OpenHW CORE-V issues: sixteen public GitHub issues taken to a disposition, each with the evidence, the proof scope, and the limits written down.
