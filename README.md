@@ -4,15 +4,22 @@ RTL verification for semiconductor and RISC-V teams. We investigate design bugs,
 
 We agree the question, inputs, deliverables, and completion criteria before work starts. When a check cannot establish an answer, we record the remaining uncertainty and the next step.
 
-## Recent upstream fixes
+## Selected results
 
-Fixes we found, reproduced and submitted to the projects themselves, reviewed by their maintainers.
+Bugs we found, reproduced and fixed in the projects themselves, reviewed and merged by their maintainers, plus investigations we published.
 
-| Project | Pull request | Status |
+| Organisation | Work | Result |
 | --- | --- | --- |
-| Verilator | [Disjunction of three or more terms after a multi-cycle antecedent never failed (#9382)](https://github.com/verilator/verilator/pull/9382) | Merged |
-| CHIPS Alliance VeeR EL2 | [Capture the illegal instruction for mtval only when it is decoded (#651)](https://github.com/chipsalliance/Cores-VeeR-EL2/pull/651) | Merged |
-| CHIPS Alliance Caliptra subsystem | [Let FcAxiFilterDiscard_A wait for the write data (#1534)](https://github.com/chipsalliance/caliptra-ss/pull/1534) | Approved |
+| **Microsoft** | CHERIoT Ibex core: wrong limit in a range check | [Merged](https://github.com/microsoft/cheriot-ibex/pull/106) by a Microsoft engineer |
+| **CEA, France** | CV32E40P: do two FPU fixes hold when pipelined? | Yes, in every run: [public report](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports/blob/main/cv32e40p-trl5/02-issue-1060-pipelined-fpu.md) |
+| **ETH Zurich and Bologna** | PULP AXI bus library: width converter | 2 write-response bugs found with formal checks |
+| **UC Berkeley** | Saturn vector unit: wrong float rounding | [Merged](https://github.com/ucb-bar/saturn-vectors/pull/117) |
+| **CHIPS Alliance** | VeeR EL2 core: trap reported the wrong instruction | [Merged](https://github.com/chipsalliance/Cores-VeeR-EL2/pull/651) |
+| **CHIPS Alliance** | Caliptra subsystem: Let FcAxiFilterDiscard_A wait for the write data | [Approved](https://github.com/chipsalliance/caliptra-ss/pull/1534) |
+| **OpenHW Foundation** | CV32E40P core: 15 coverage holes, open two years | All 15 answered: [report](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports/blob/main/cv32e40p-trl5/03-coverage-holes-trl5-scope.md); 3 pull requests merged ([#1072](https://github.com/openhwfoundation/cv32e40p/pull/1072), [CVE2 #334](https://github.com/openhwgroup/cve2/pull/334), [core-v-mcu #371](https://github.com/openhwgroup/core-v-mcu/pull/371)) |
+| **Verilator** | Simulator: some assertions could never fail | [Merged](https://github.com/verilator/verilator/pull/9382) |
+
+Every merged pull request, kept up to date by GitHub: [live list](https://github.com/search?q=author%3Aavinashkollu-git+is%3Apr+is%3Amerged&type=pullrequests).
 
 ## How we work, in sixteen documents
 
