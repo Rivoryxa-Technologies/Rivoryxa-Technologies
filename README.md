@@ -1,6 +1,8 @@
 # Rivoryxa Technologies
 
-RTL verification for semiconductor and RISC-V teams. We investigate design bugs, coverage gaps, and design rules, with evidence your team can inspect and rerun.
+Chip design and verification, from RTL to GDSII. We take on the full chip flow, or any part of it. We find and prove hardware bugs before they reach silicon, and our verification results come with evidence your team can rerun.
+
+We are a service company. We work in your tools and your environment, under NDA. When the work ends, we deliver all project files to you and delete our copies, as the NDA sets out.
 
 We agree the question, inputs, deliverables, and completion criteria before work starts. When a check cannot establish an answer, we record the remaining uncertainty and the next step.
 
@@ -15,19 +17,18 @@ Bugs we found, reproduced and fixed in the projects themselves, reviewed and mer
 | **ETH Zurich and Bologna** | PULP AXI bus library: width converter | 2 write-response bugs found with formal checks |
 | **UC Berkeley** | Saturn vector unit: wrong float rounding | [Merged](https://github.com/ucb-bar/saturn-vectors/pull/117) |
 | **CHIPS Alliance** | VeeR EL2 core: trap reported the wrong instruction | [Merged](https://github.com/chipsalliance/Cores-VeeR-EL2/pull/651) |
-| **CHIPS Alliance** | Caliptra subsystem: Let FcAxiFilterDiscard_A wait for the write data | [Approved](https://github.com/chipsalliance/caliptra-ss/pull/1534) |
 | **OpenHW Foundation** | CV32E40P core: 15 coverage holes, open two years | All 15 answered: [report](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports/blob/main/cv32e40p-trl5/03-coverage-holes-trl5-scope.md); 3 pull requests merged ([#1072](https://github.com/openhwfoundation/cv32e40p/pull/1072), [CVE2 #334](https://github.com/openhwgroup/cve2/pull/334), [core-v-mcu #371](https://github.com/openhwgroup/core-v-mcu/pull/371)) |
 | **Verilator** | Simulator: some assertions could never fail | [Merged](https://github.com/verilator/verilator/pull/9382) |
 
 Every merged pull request, kept up to date by GitHub: [live list](https://github.com/search?q=author%3Aavinashkollu-git+is%3Apr+is%3Amerged&type=pullrequests).
 
-## How we work, in sixteen documents
+## How we work, in twenty two reports
 
-[CORE-V investigation reports](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports) shows the method applied to real OpenHW CORE-V issues: sixteen public GitHub issues taken to a disposition, each with the evidence, the proof scope, and the limits written down.
+[CORE-V investigation reports](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports) shows the method applied to real OpenHW CORE-V issues: twenty two public GitHub issues taken to a disposition, each with the evidence, the proof scope, and the limits written down.
 
-Every report follows the clause order used in published silicon errata and anomaly reports: status, description, conditions, implications, action, evidence, limitations and scope, provenance. Where a field was not recorded, it says so rather than being filled in. Ten of the sixteen issues were still open upstream when the reports were published, and none of the reports has been submitted upstream.
+Every report follows the clause order used in published silicon errata and anomaly reports: status, description, conditions, implications, action, evidence, limitations and scope, provenance. Where a field was not recorded, it says so rather than being filled in. The repository lists the upstream state of each issue.
 
-Read [issue 1010](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports/blob/main/reports/rtl-triage-cv32e40p-1010.pdf) first. It is three pages: a coverage hole proven unreachable, the two proofs that establish it, the cover that shows the proofs are not trivially true, the waiver text, and what the result does not establish.
+Read [issue 1010](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports/blob/main/reports/rtl-triage-cv32e40p-1010.pdf) first. It is three pages: a coverage hole settled row by row, with two condition rows proven unreachable, one row reached by a new test, and a statement of what the result does not establish.
 
 ## Integration and subsystem examples
 
@@ -58,7 +59,11 @@ These compact teaching designs explain individual checks and testbench tools. Th
 | A timer interrupt disappears after its compare value | [RISC-V machine timer](https://github.com/Rivoryxa-Technologies/riscv-mtimer-verification) | Seeded failure, simulation, formal counterexample, checked correction, and coverage dispositions |
 | A random test misses corruption when a FIFO fills | [Asynchronous FIFO](https://github.com/Rivoryxa-Technologies/cdc-verification) | Directed failure on a seeded variant and passing functional tests at three clock pairs |
 
-## Services supported by these examples
+## Services
+
+RTL design, functional verification, formal verification, RISC-V verification and debug, FPGA builds and board bring up, synthesis, gate level simulation, static timing analysis, physical design to GDSII, and analog and mixed signal. The [website](https://www.rivoryxatechnologies.com/services/) describes each one.
+
+The public examples above support these verification services:
 
 - **RISC-V verification:** investigate a defined architectural or subsystem requirement, with the tested configuration and limits recorded.
 - **RISC-V architectural tests (ACT4):** pinned test generation, simulator integration, and a complete result matrix for the agreed core configuration.
@@ -67,7 +72,7 @@ These compact teaching designs explain individual checks and testbench tools. Th
 - **Bug reproduction and root cause:** a replayable failure when one can be found, a cause analysis, and checks of a proposed correction.
 - **Coverage closure:** investigate gaps and record directed tests, proofs, supported waivers, or unresolved outcomes.
 - **Formal verification and SVA:** design properties, assumptions, counterexamples, proof scope, and reachability checks.
-- **Simulation environments:** cocotb or UVM stimulus, reference models, automatic checking, and supported coverage or scenario reports for an agreed scope.
+- **Simulation environments:** UVM or Python stimulus, reference models, automatic checking, and supported coverage or scenario reports for an agreed scope.
 - **Asynchronous FIFO verification:** functional checks for loss, duplication, and reordering across the tested clocks and reset conditions, plus bound pointer and synchronizer assertions where agreed. This does not replace structural CDC analysis or electrical sign off.
 
 ## Reference code with limited evidence
@@ -80,4 +85,4 @@ Open an issue with the repository revision, tool versions, command, expected beh
 
 Confidential work begins with an agreed scope, NDA, and source exchange process.
 
-[Website](https://www.rivoryxatechnologies.com/) · [Discuss a verification problem by email](mailto:rivoryxatechnologies@gmail.com) · [LinkedIn](https://www.linkedin.com/company/rivoryxa-technologies/)
+[Website](https://www.rivoryxatechnologies.com/) · [Discuss a verification problem by email](mailto:office@rivoryxatechnologies.com) · [LinkedIn](https://www.linkedin.com/company/rivoryxa-technologies/)
